@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "meihua-structural"
+version = "0.1.0"
+description = "梅花易數結構式（卦序／體用／旺衰）台股方向判斷模型 — 不以爻辭字義推方向"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Cheng Jeng"}]
+keywords = ["meihua", "yishu", "divination", "quant", "taiwan-stock", "structure"]
+
+[project.scripts]
+meihua-structural = "meihua_structural.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+meihua_structural = ["_hexagram_data.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
