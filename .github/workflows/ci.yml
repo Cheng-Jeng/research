@@ -22,3 +22,5 @@ jobs:
           pip install -e . pytest
       - name: Test
         run: pytest -q
+
+# 驗證：SSH deploy key 推送測試
