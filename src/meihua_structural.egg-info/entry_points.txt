@@ -1,2 +1,0 @@
-[console_scripts]
-meihua-structural = meihua_structural.cli:main
